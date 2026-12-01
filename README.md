@@ -1,4 +1,4 @@
-# James Wilson Alburo
+# James Wilson
 
 ## Tech Stack
 
